@@ -384,6 +384,8 @@ const HELLOASSO_DONATION_URL =
   'https://www.helloasso.com/associations/passerelles-d-avenir/formulaires/1?_gl=1*1xgf3js*_gcl_aw*R0NMLjE3OTMxMzU5MTQuQ2p3S0NBandsNEhYQmhBakVpd0FIbHBXaEFoc0NQZEY0cVNrdW1Uak0zQ01HemM2am8yNjFfUy1wQmJob3UtOExrNEZqV29vYmMwTHd4b0MtejRRQXZEX0J3RQ..*_gcl_au*MTg4MjY0Nzg1Ny4xNzkzMTM1OTE0Li0uLS4xNzkzMTM2MzQ0LjE3MDU2OTA1NzEuMTc5MzEzNjM0NS4xNzkzMTM3Mjky'
 const HELLOASSO_EMBED_URL =
   'https://www.helloasso.com/associations/passerelles-d-avenir/formulaires/1/widget'
+const HELLOASSO_ADHESION_URL =
+  'https://www.helloasso.com/associations/passerelles-d-avenir/adhesions/adhesion-2027-passerelles-d-avenir'
 
 const sponsorProfiles = [
   'Particulier',
@@ -598,6 +600,15 @@ function App() {
             <a className="primary-button" href="#rejoindre">
               Rejoindre l’association
               <ArrowRight size={18} />
+            </a>
+            <a
+              className="secondary-button"
+              href={HELLOASSO_ADHESION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Adhérer en ligne
+              <ExternalLink size={16} />
             </a>
             <a className="secondary-button" href="#parrainage">Devenir parrain ou marraine</a>
             <a className="tertiary-button" href="#engager">Faire un don</a>
@@ -1238,6 +1249,23 @@ function App() {
             </p>
 
             <div className="join-cards-grid">
+              <a
+                className="join-interactive-card"
+                href={HELLOASSO_ADHESION_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div className="join-interactive-icon">
+                  <HeartHandshake size={24} aria-hidden="true" />
+                </div>
+                <div className="join-interactive-info">
+                  <span className="join-interactive-label">Adhésion 2027 en ligne</span>
+                  <strong className="join-interactive-value">Adhérer via HelloAsso</strong>
+                  <span className="join-interactive-hint">Cliquez pour accéder au formulaire officiel sécurisé</span>
+                </div>
+                <ExternalLink className="join-interactive-arrow" size={18} aria-hidden="true" />
+              </a>
+
               <a className="join-interactive-card" href="mailto:passerelleresdavenir.asso@gmail.com">
                 <div className="join-interactive-icon">
                   <Mail size={24} aria-hidden="true" />
@@ -1285,6 +1313,7 @@ function App() {
           <a href="#programmes" onClick={handleProgramsClick}>Notre programme annuel</a>
           <a href="#parrainage">Notre programme de parrainage</a>
           <a href="#engager">Faire un don</a>
+          <a href={HELLOASSO_ADHESION_URL} target="_blank" rel="noopener noreferrer">Adhérer</a>
           <a href="#contact">Contact</a>
         </div>
 
