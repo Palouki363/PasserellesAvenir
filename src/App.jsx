@@ -6,7 +6,6 @@ import {
   ChevronRight,
   ExternalLink,
   HandHeart,
-  Heart,
   HeartHandshake,
   Leaf,
   Mail,
@@ -563,11 +562,6 @@ function App() {
               </a>
             ))}
           </div>
-
-          <a className="nav-cta nav-cta-parrainage" href="#parrainage">
-            <Heart size={16} className="nav-cta-heart" fill="currentColor" />
-            <span>Notre programme de parrainage</span>
-          </a>
         </nav>
       </header>
 
